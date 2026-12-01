@@ -1,0 +1,11 @@
+{
+  "git_author": "you@example.com",
+  "repos": [
+    { "path": "/path/to/acme-web", "client": "Acme" },
+    { "path": "/path/to/globex-api", "client": "Globex" }
+  ],
+  "meeting_keywords": {
+    "Acme": ["acme", "launch review"],
+    "Globex": ["globex", "api sync"]
+  }
+}
